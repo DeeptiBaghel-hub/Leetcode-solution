@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0458-poor-pigs) |
@@ -607,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/DeeptiBaghel-hub/Leetcode-solution/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
